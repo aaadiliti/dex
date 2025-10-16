@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>neurapse — cognition engine for the media age</title>
+  <meta name="description" content="neurapse (a product of dexxlabs) transforms long-form media into searchable, intelligent knowledge. currently in private prototype." />
+  <style>
+    :root{
+      --bg:#ffffff; --fg:#0b0b0b; --muted:#6b6b6b; --accent: #111827;
+      --maxw:680px;
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root{ --bg:#0b0b0d; --fg:#e7e7e7; --muted:#9aa1a6; --accent:#fff; }
+    }
+    html,body{height:100%}
+    body{
+      margin:0; background:var(--bg); color:var(--fg);
+      display:flex; align-items:center; justify-content:center;
+      -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+      padding:48px 20px;
+      opacity:0; animation:fade-in 1s forwards;
+    }
+    @keyframes fade-in {
+      from { opacity:0; transform:translateY(10px); }
+      to   { opacity:1; transform:translateY(0); }
+    }
+    .card{
+      max-width:var(--maxw); width:100%;
+    }
+    h1{
+      margin:0 0 12px 0; font-size: 32px; letter-spacing:-0.03em;
+      font-weight:700;
+    }
+    p.lead{
+      margin:0 0 28px 0; font-size:18px; line-height:1.6; color:var(--muted);
+    }
+    .cta{
+      display:flex; gap:12px; align-items:center; flex-wrap:wrap;
+      margin:14px 0 28px 0; justify-content:center;
+    }
+    .pill{
+      border:1px solid rgba(0,0,0,0.08); padding:12px 18px; border-radius:12px;
+      font-size:14px; color:var(--muted); background:transparent; text-decoration:none;
+      transition: all 0.2s ease;
+    }
+    .pill.email {
+      background-color: var(--accent);
+      color: var(--bg);
+      border-color: var(--accent);
+      font-weight: 500;
+    }
+    .pill:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+    @media (prefers-color-scheme: dark) {
+      .pill{ border-color: rgba(255,255,255,0.08); }
+      .pill.email {
+        border-color: var(--accent);
+      }
+      .pill:hover {
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      }
+    }
+    footer{font-size:14px; color:var(--muted); margin-top:32px}
+    .brand{ font-weight:600; color:var(--accent) }
+    .center{ text-align:center }
+    a.email{ color:inherit; text-decoration:none; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <section class="center">
+      <h1>a cognition engine for the media age.</h1>
+      <p class="lead">
+        neurapse transforms long-form media into searchable, intelligent knowledge; from podcasts and videos to lectures and books. we turn passive content into active intelligence.
+      </p>
+
+      <div class="cta">
+        <a class="pill email" href="mailto:you@neurapse.xyz">request access</a>
+      </div>
+
+      <footer>
+        a product of <span class="brand">dexxlabs</span>. built with open-source.
+      </footer>
+    </section>
+  </main>
+</body>
+</html>
